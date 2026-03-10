@@ -1,0 +1,5 @@
+{
+    "type": "test",
+    "token": "test-hook-token",
+    "secret": "test-secret"
+}
