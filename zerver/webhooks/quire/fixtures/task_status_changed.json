@@ -1,0 +1,31 @@
+{
+    "type": "notification",
+    "token": "test-hook-token",
+    "secret": "test-secret",
+    "projectSummary": {
+        "oid": "ProjOid123",
+        "id": "my-web-app"
+    },
+    "organizationSummary": {
+        "oid": "OrgOid456",
+        "id": "acme-corp"
+    },
+    "data": {
+        "type": 3,
+        "when": "2026-03-01T12:00:00.000Z",
+        "what": {
+            "oid": "TaskOidABC",
+            "id": 101,
+            "name": "Fix login page bug"
+        },
+        "who": {
+            "oid": "UserOid789",
+            "id": "john_doe",
+            "name": "John Doe"
+        },
+        "value": {
+            "name": "In Progress",
+            "value": 1
+        }
+    }
+}

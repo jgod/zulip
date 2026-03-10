@@ -818,6 +818,12 @@ INCOMING_WEBHOOK_INTEGRATIONS: list[IncomingWebhookIntegration] = [
         "pingdom", ["monitoring"], [WebhookScreenshotConfig("http_up_to_down.json")]
     ),
     IncomingWebhookIntegration(
+        "quire",
+        ["project-management"],
+        [WebhookScreenshotConfig("task_created.json")],
+        display_name="Quire",
+    ),
+    IncomingWebhookIntegration(
         "radarr", ["entertainment"], [WebhookScreenshotConfig("radarr_movie_grabbed.json")]
     ),
     IncomingWebhookIntegration(
